@@ -1,0 +1,19 @@
+
+name: Test Cloud Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check Python
+        run: python --version
+
+      - name: Check FFmpeg
+        run: ffmpeg -version
+
+      - name: Test runner
+        run: echo "GitHub cloud runner is working!"
